@@ -35,7 +35,7 @@
     "@angular/router": "^22.3.4",
     "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@schematics/angular": "^22.3.2",
     "@types/node": "^22.20.8",
     "@vitest/coverage-v8": "^5.1.2",
